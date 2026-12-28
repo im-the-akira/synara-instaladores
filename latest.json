@@ -1,0 +1,7 @@
+{
+  "version": "2.1.1",
+  "notes": "Primeira versão protegida: núcleo compilado e atualização assinada.",
+  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.1.1/Synara-Setup-2.1.1.exe",
+  "sha256": "244b66f12c11cecf9b32c1abb32858b5ce879c663d9f3f0fbb0c1fe2617c4a92",
+  "sig": "ce2204de14bfdfc1f10ceb86f2c88b4e951bbea6517a8f21abcd60c890e02134d9511ca453046f6820cd45fe48100a04faf110be0f06a54f4c6d19cdbe862202"
+}
