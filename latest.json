@@ -1,7 +1,7 @@
 {
-  "version": "2.2.0",
-  "notes": "Chat completo: anexos, alterar arquivos do projeto, Permitir e Negar, e lista do que mudou.",
-  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.2.0/Synara-Setup-2.2.0.exe",
-  "sha256": "5d2ffdaf1cc944a3f84c294984054a3709ed563d12bfff987217cd59f706bb10",
-  "sig": "3f57c28f3971d26f680992a65f3228082751532cb5399df7ded6950e728d8ebb7e440979e094b0b2d19d0338dbb72e4f9a18ad0c8743d72874c9b9d5e0d08c06"
+  "version": "2.2.1",
+  "notes": "Corrige o botão de atualizar e mostra a versão nas Configurações.",
+  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.2.1/Synara-Setup-2.2.1.exe",
+  "sha256": "9c6d02449978f367f5b2611ee3d372d3c5e23b46f159e09ec8ea74f875fc320e",
+  "sig": "e64433cd13159eea214778cfdf1648000aa2feb7cf324c411d4e655216b07cae4d7137cf8494e396d8a2dad332c8d03449b1909a671d1d5be611e590d4a2cf09"
 }
