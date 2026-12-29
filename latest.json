@@ -1,7 +1,7 @@
 {
-  "version": "2.2.1",
-  "notes": "Corrige o botão de atualizar e mostra a versão nas Configurações.",
-  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.2.1/Synara-Setup-2.2.1.exe",
-  "sha256": "9c6d02449978f367f5b2611ee3d372d3c5e23b46f159e09ec8ea74f875fc320e",
-  "sig": "e64433cd13159eea214778cfdf1648000aa2feb7cf324c411d4e655216b07cae4d7137cf8494e396d8a2dad332c8d03449b1909a671d1d5be611e590d4a2cf09"
+  "version": "2.2.2",
+  "notes": "O Synara abre mais rápido.",
+  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.2.2/Synara-Setup-2.2.2.exe",
+  "sha256": "b2ed08a4f749244f111899d939698f7d0c676f3c3f0845d7a2311eb8593bd300",
+  "sig": "d796c4e37c968be3138889f2097d357ad3010dbf1b7cf6a71fd71556751e1dc6e110e466ba8db4d5322832d1886a2b4ebd67edaeed78c4d4e9af54f2f9f5740e"
 }
