@@ -1,7 +1,7 @@
 {
-  "version": "2.2.2",
-  "notes": "O Synara abre mais rápido.",
-  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.2.2/Synara-Setup-2.2.2.exe",
-  "sha256": "b2ed08a4f749244f111899d939698f7d0c676f3c3f0845d7a2311eb8593bd300",
-  "sig": "d796c4e37c968be3138889f2097d357ad3010dbf1b7cf6a71fd71556751e1dc6e110e466ba8db4d5322832d1886a2b4ebd67edaeed78c4d4e9af54f2f9f5740e"
+  "version": "2.3.0",
+  "notes": "Visual novo e ilha de uso na tela do Windows.",
+  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.3.0/Synara-Setup-2.3.0.exe",
+  "sha256": "2b79515d9e36102e3e0d7cfa194c43301d72ca241533091fbe0301fdd22e43c6",
+  "sig": "4399271591d2e68a88183711fc09467b58b8e023aa0094ae0da4309816811df9ad957673815e46bd01f1c23c6aac878f028f02438f785c655f3f782070b93004"
 }
