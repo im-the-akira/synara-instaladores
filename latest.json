@@ -1,7 +1,7 @@
 {
-  "version": "2.1.1",
-  "notes": "Primeira versão protegida: núcleo compilado e atualização assinada.",
-  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.1.1/Synara-Setup-2.1.1.exe",
-  "sha256": "244b66f12c11cecf9b32c1abb32858b5ce879c663d9f3f0fbb0c1fe2617c4a92",
-  "sig": "ce2204de14bfdfc1f10ceb86f2c88b4e951bbea6517a8f21abcd60c890e02134d9511ca453046f6820cd45fe48100a04faf110be0f06a54f4c6d19cdbe862202"
+  "version": "2.2.0",
+  "notes": "Chat completo: anexos, alterar arquivos do projeto, Permitir e Negar, e lista do que mudou.",
+  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.2.0/Synara-Setup-2.2.0.exe",
+  "sha256": "5d2ffdaf1cc944a3f84c294984054a3709ed563d12bfff987217cd59f706bb10",
+  "sig": "3f57c28f3971d26f680992a65f3228082751532cb5399df7ded6950e728d8ebb7e440979e094b0b2d19d0338dbb72e4f9a18ad0c8743d72874c9b9d5e0d08c06"
 }
