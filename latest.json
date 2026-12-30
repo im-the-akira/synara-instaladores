@@ -1,8 +1,8 @@
 {
-  "version": "2.5.1",
-  "notes": "Mais segurança: projetos abertos no Claude e no OpenCode não rodam programas escondidos, a IA não digita em terminais e as próximas atualizações têm a versão conferida.",
-  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.5.1/Synara-Setup-2.5.1.exe",
-  "sha256": "aade3cd1b4ecc2250b4ccca0f3809ac34dffadae2af2be86016bd36c719dcd0d",
-  "sig": "c88c70648f80c75dd8effb5551397e1edd390e287be92d4b6f0860063b558847f688da35e9d9fecb519c4cdc9b1d700339eadb849f125a7dc584a4e30f5aae06",
-  "sig2": "bdf26e4925025e1b3ad3b23c3c0b4d7758bb8316bc1b6460843eada8611d31d06b8d69898f646055af78c4b4dbcfedac21af942bf3fccedb403be63a144ef406"
+  "version": "2.6.0",
+  "notes": "Backup completo: uma cópia por dia das conversas, anexos, memória e agentes em outro disco, protegida por uma chave só sua. Dá para testar e restaurar em Configurações.",
+  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.6.0/Synara-Setup-2.6.0.exe",
+  "sha256": "198a0ef32002d1ea0dd1e4fb84b0a3bb6980ff3753f1d5b06449a2a6038906bf",
+  "sig": "e967809cad08a6f40f56ee8c0b7c6d9ca7b00032345b7146ca14bed68833e546c7ff502d84f395819f0eaee088811b5056839c56f7c5c110f71efa87ab403109",
+  "sig2": "22168732f8e37c246343ef28edf4728846dfc3ed2759d880f36cd61947050534813e2202ff4bb1519c8d32b069f82135a7bd2ec0017f774f4e99cd4a0db7dc08"
 }
