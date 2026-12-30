@@ -1,7 +1,7 @@
 {
-  "version": "2.4.0",
-  "notes": "Marca nova, entrada animada, ilha de uso no topo da tela e temas de cor.",
-  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.4.0/Synara-Setup-2.4.0.exe",
-  "sha256": "7f9efa7378548793459d3df4f6575cc5125776b220b2cd7db3b08e4f248e4609",
-  "sig": "2f5c0d95d1602cfc611cbfa0b27b58797dc2ac81a69b449299d8264f3f8c59600422d1c641b6b606946ef7c9078310c0d4613d9b42407073dfc41a2e31db4504"
+  "version": "2.4.1",
+  "notes": "Tira a faixa clara que aparecia atrás da ilha de uso.",
+  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.4.1/Synara-Setup-2.4.1.exe",
+  "sha256": "de1af5ca05dae49adf0810b7b4228274679baccd5377cc17ae331b1717cff844",
+  "sig": "162c71a8d1274d5ed6df0cd3289107c556f3aff5ad3bec898a1dd262784a04f13e40d4729de6b9ab8d2d6b1f739aee3e9c48a1f3c2fde0695a03fcd038ba610d"
 }
