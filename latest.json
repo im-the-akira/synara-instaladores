@@ -1,7 +1,7 @@
 {
-  "version": "2.4.1",
-  "notes": "Tira a faixa clara que aparecia atrás da ilha de uso.",
-  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.4.1/Synara-Setup-2.4.1.exe",
-  "sha256": "de1af5ca05dae49adf0810b7b4228274679baccd5377cc17ae331b1717cff844",
-  "sig": "162c71a8d1274d5ed6df0cd3289107c556f3aff5ad3bec898a1dd262784a04f13e40d4729de6b9ab8d2d6b1f739aee3e9c48a1f3c2fde0695a03fcd038ba610d"
+  "version": "2.5.0",
+  "notes": "Login das contas pelo navegador, sem abrir o terminal. O OpenCode volta a responder e dá para remover contas já usadas.",
+  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.5.0/Synara-Setup-2.5.0.exe",
+  "sha256": "ad7b309028497860cfcb83392fc79419e1b4ba5f0445c1c955fe4e77bd924fa4",
+  "sig": "053a619adea3cad77e8ed9ea7d580807f26300698bf1c99267c2d0eb823e28d49ce34437616b790543a0229b4af4d0aefb540f764b4e5b5ebdfcd4e887e59b0c"
 }
