@@ -1,8 +1,8 @@
 {
-  "version": "2.6.0",
-  "notes": "Backup completo: uma cópia por dia das conversas, anexos, memória e agentes em outro disco, protegida por uma chave só sua. Dá para testar e restaurar em Configurações.",
-  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.6.0/Synara-Setup-2.6.0.exe",
-  "sha256": "198a0ef32002d1ea0dd1e4fb84b0a3bb6980ff3753f1d5b06449a2a6038906bf",
-  "sig": "e967809cad08a6f40f56ee8c0b7c6d9ca7b00032345b7146ca14bed68833e546c7ff502d84f395819f0eaee088811b5056839c56f7c5c110f71efa87ab403109",
-  "sig2": "22168732f8e37c246343ef28edf4728846dfc3ed2759d880f36cd61947050534813e2202ff4bb1519c8d32b069f82135a7bd2ec0017f774f4e99cd4a0db7dc08"
+  "version": "2.7.0",
+  "notes": "Desfazer: quando a IA muda arquivos do seu projeto, um clique devolve tudo ao que era antes. O que você mudou depois nunca é sobrescrito.",
+  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.7.0/Synara-Setup-2.7.0.exe",
+  "sha256": "8cf3c879794e8faa18b21da10e8b91aaa3a95982bba8e457fd69cf027f308bb8",
+  "sig": "c2f9de12a68ed321bd0ac531994b6a4053b5340b54f0a61b52d1818cd044fcb2ce0439c75946cf635018e39a138244fbf3d5ae7e3a855ecf305131f639924003",
+  "sig2": "bba2e98162c0327887cafb4d6bba7518521bdd351e1cb1dc72fa3897e3887fafa639180bb6ca4fcba82cdf0a5bb3ebc50252441f269e3c3d41c92afe8d9f2c02"
 }
