@@ -1,7 +1,8 @@
 {
-  "version": "2.5.0",
-  "notes": "Login das contas pelo navegador, sem abrir o terminal. O OpenCode volta a responder e dá para remover contas já usadas.",
-  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.5.0/Synara-Setup-2.5.0.exe",
-  "sha256": "ad7b309028497860cfcb83392fc79419e1b4ba5f0445c1c955fe4e77bd924fa4",
-  "sig": "053a619adea3cad77e8ed9ea7d580807f26300698bf1c99267c2d0eb823e28d49ce34437616b790543a0229b4af4d0aefb540f764b4e5b5ebdfcd4e887e59b0c"
+  "version": "2.5.1",
+  "notes": "Mais segurança: projetos abertos no Claude e no OpenCode não rodam programas escondidos, a IA não digita em terminais e as próximas atualizações têm a versão conferida.",
+  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.5.1/Synara-Setup-2.5.1.exe",
+  "sha256": "aade3cd1b4ecc2250b4ccca0f3809ac34dffadae2af2be86016bd36c719dcd0d",
+  "sig": "c88c70648f80c75dd8effb5551397e1edd390e287be92d4b6f0860063b558847f688da35e9d9fecb519c4cdc9b1d700339eadb849f125a7dc584a4e30f5aae06",
+  "sig2": "bdf26e4925025e1b3ad3b23c3c0b4d7758bb8316bc1b6460843eada8611d31d06b8d69898f646055af78c4b4dbcfedac21af942bf3fccedb403be63a144ef406"
 }
