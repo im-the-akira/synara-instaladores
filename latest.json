@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
-  "notes": "Visual novo e ilha de uso na tela do Windows.",
-  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.3.0/Synara-Setup-2.3.0.exe",
-  "sha256": "2b79515d9e36102e3e0d7cfa194c43301d72ca241533091fbe0301fdd22e43c6",
-  "sig": "4399271591d2e68a88183711fc09467b58b8e023aa0094ae0da4309816811df9ad957673815e46bd01f1c23c6aac878f028f02438f785c655f3f782070b93004"
+  "version": "2.4.0",
+  "notes": "Marca nova, entrada animada, ilha de uso no topo da tela e temas de cor.",
+  "url": "https://github.com/im-the-akira/synara-instaladores/releases/download/v2.4.0/Synara-Setup-2.4.0.exe",
+  "sha256": "7f9efa7378548793459d3df4f6575cc5125776b220b2cd7db3b08e4f248e4609",
+  "sig": "2f5c0d95d1602cfc611cbfa0b27b58797dc2ac81a69b449299d8264f3f8c59600422d1c641b6b606946ef7c9078310c0d4613d9b42407073dfc41a2e31db4504"
 }
